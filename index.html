@@ -4,6 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Asteroids</title>
+    
+    <!-- PWA Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Asteroids">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#000000">
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" href="assets/images/asteroid-large.svg">
+    <link rel="apple-touch-icon" sizes="152x152" href="assets/images/asteroid-large.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/asteroid-large.svg">
+    <link rel="apple-touch-icon" sizes="167x167" href="assets/images/asteroid-large.svg">
+    
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -51,11 +68,11 @@
             <button id="touch-left" class="control-btn">
                 <img src="assets/images/button-left.svg" alt="Left" width="30" height="30">
             </button>
-            <button id="touch-up" class="control-btn">
-                <img src="assets/images/button-up.svg" alt="Thrust" width="30" height="30">
-            </button>
             <button id="touch-right" class="control-btn">
                 <img src="assets/images/button-right.svg" alt="Right" width="30" height="30">
+            </button>
+            <button id="touch-up" class="control-btn">
+                <img src="assets/images/button-up.svg" alt="Thrust" width="30" height="30">
             </button>
             <button id="touch-down" class="control-btn">
                 <img src="assets/images/button-down.svg" alt="Fire" width="30" height="30">
@@ -74,5 +91,20 @@
     <script src="js/entities/ufo.js"></script>
     <script src="js/game.js"></script>
     <script src="js/main.js"></script>
+    
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
 </body>
 </html> 

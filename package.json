@@ -1,0 +1,15 @@
+{
+  "name": "asteroids-game",
+  "version": "1.0.0",
+  "description": "Classic Asteroids arcade game with modern visuals",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "benchmark": "node run-benchmarks.js",
+    "screenshots": "node generate-screenshots.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^21.0.0"
+  }
+}

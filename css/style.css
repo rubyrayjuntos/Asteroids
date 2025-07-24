@@ -177,15 +177,20 @@ body {
 #touch-controls {
     display: none;
     position: fixed;
-    bottom: 30px;
-    right: 30px;
-    width: 200px;
-    height: 200px;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 280px;
+    height: 80px;
     pointer-events: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
 }
 
 .control-btn {
-    position: absolute;
+    position: relative;
     width: 60px;
     height: 60px;
     background-color: rgba(255, 255, 255, 0.1);
@@ -202,6 +207,7 @@ body {
     user-select: none;
     -webkit-tap-highlight-color: transparent;
     backdrop-filter: blur(5px);
+    flex-shrink: 0;
 }
 
 .control-btn img {
@@ -221,34 +227,20 @@ body {
     filter: brightness(1.5);
 }
 
-#touch-up {
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
-}
-
-#touch-down {
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-}
-
-#touch-left {
-    left: 0;
-    top: 50%;
-    transform: translateY(-50%);
-}
-
-#touch-right {
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
+/* Remove the old positioning styles since we're using flexbox now */
+#touch-up, #touch-down, #touch-left, #touch-right {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    transform: none;
 }
 
 /* Responsive design for touch devices */
 @media (pointer: coarse) {
     #touch-controls {
-        display: block;
+        display: flex;
     }
     
     #game-canvas {
