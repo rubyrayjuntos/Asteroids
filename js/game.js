@@ -402,6 +402,13 @@ class Game {
     showScreen(screen) {
         this.startScreen.style.display = screen === 'start' ? 'block' : 'none';
         this.gameOverScreen.style.display = screen === 'game-over' ? 'block' : 'none';
+
+        // Accessibility: Move focus to the primary action button
+        if (screen === 'start') {
+            setTimeout(() => document.getElementById('start-button')?.focus(), 50);
+        } else if (screen === 'game-over') {
+            setTimeout(() => document.getElementById('play-again-button')?.focus(), 50);
+        }
     }
 }
 
