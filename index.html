@@ -26,7 +26,9 @@
 <body>
     <div id="game-container">
         <!-- Game Canvas -->
-        <canvas id="game-canvas" width="800" height="600"></canvas>
+        <canvas id="game-canvas" width="800" height="600" aria-label="Asteroids Game Screen" role="img">
+            <p>Your browser does not support the canvas element. This game requires a modern browser to play.</p>
+        </canvas>
         
         <!-- UI Layer -->
         <div id="ui-layer">
@@ -65,17 +67,17 @@
         
         <!-- Touch Controls -->
         <div id="touch-controls">
-            <button id="touch-left" class="control-btn">
-                <img src="assets/images/button-left.svg" alt="Left" width="30" height="30">
+            <button id="touch-left" class="control-btn" aria-label="Rotate Left">
+                <img src="assets/images/button-left.svg" alt="" width="30" height="30" aria-hidden="true">
             </button>
-            <button id="touch-right" class="control-btn">
-                <img src="assets/images/button-right.svg" alt="Right" width="30" height="30">
+            <button id="touch-right" class="control-btn" aria-label="Rotate Right">
+                <img src="assets/images/button-right.svg" alt="" width="30" height="30" aria-hidden="true">
             </button>
-            <button id="touch-up" class="control-btn">
-                <img src="assets/images/button-up.svg" alt="Thrust" width="30" height="30">
+            <button id="touch-up" class="control-btn" aria-label="Thrust">
+                <img src="assets/images/button-up.svg" alt="" width="30" height="30" aria-hidden="true">
             </button>
-            <button id="touch-down" class="control-btn">
-                <img src="assets/images/button-down.svg" alt="Fire" width="30" height="30">
+            <button id="touch-down" class="control-btn" aria-label="Fire">
+                <img src="assets/images/button-down.svg" alt="" width="30" height="30" aria-hidden="true">
             </button>
         </div>
     </div>

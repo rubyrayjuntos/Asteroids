@@ -402,6 +402,13 @@ class Game {
     showScreen(screen) {
         this.startScreen.style.display = screen === 'start' ? 'block' : 'none';
         this.gameOverScreen.style.display = screen === 'game-over' ? 'block' : 'none';
+
+        // Palette: Manage focus for accessibility
+        if (screen === 'start') {
+            document.getElementById('start-button').focus();
+        } else if (screen === 'game-over') {
+            document.getElementById('play-again-button').focus();
+        }
     }
 }
 
