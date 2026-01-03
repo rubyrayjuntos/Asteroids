@@ -169,6 +169,13 @@ body {
     transform: scale(1.05);
 }
 
+.screen button:focus-visible {
+    outline: 2px solid #4FC3F7;
+    outline-offset: 4px;
+    box-shadow: 0 0 15px #4FC3F7;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
 .hidden {
     display: none;
 }
@@ -225,6 +232,12 @@ body {
 
 .control-btn:active img {
     filter: brightness(1.5);
+}
+
+.control-btn:focus-visible {
+    outline: 2px solid #4FC3F7;
+    box-shadow: 0 0 15px #4FC3F7;
+    background-color: rgba(255, 255, 255, 0.2);
 }
 
 /* Remove the old positioning styles since we're using flexbox now */
