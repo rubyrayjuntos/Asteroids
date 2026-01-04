@@ -169,6 +169,12 @@ body {
     transform: scale(1.05);
 }
 
+button:focus-visible {
+    outline: 3px solid #4FC3F7;
+    outline-offset: 2px;
+    box-shadow: 0 0 10px #4FC3F7;
+}
+
 .hidden {
     display: none;
 }
