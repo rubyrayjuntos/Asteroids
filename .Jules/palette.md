@@ -1,0 +1,3 @@
+## 2026-01-05 - Accessibility Micro-Improvements
+**Learning:** Combining CSS `:focus-visible` styles with JS focus management (auto-focusing buttons on modal appearance) significantly improves keyboard navigation without disrupting mouse users. Adding ARIA labels to icon-only buttons is a low-effort, high-impact accessibility win.
+**Action:** Always verify focus states visually using `:focus-visible` and ensuring `outline-offset` is used to prevent the outline from overlapping the element's border. When handling modal states (like "Game Over"), explicitly move focus to the primary action button.
