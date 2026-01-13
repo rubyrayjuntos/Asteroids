@@ -85,6 +85,12 @@ class InputHandler {
      * @param {KeyboardEvent} event - Keyboard event
      */
     handleKeyDown(event) {
+        // Allow default behavior for interactive elements to enable keyboard navigation
+        const isInteractive = ['BUTTON', 'A', 'INPUT', 'TEXTAREA'].includes(event.target.tagName);
+        if (isInteractive) {
+            return;
+        }
+
         switch (event.code) {
             case 'ArrowLeft':
                 this.state.rotateLeft = true;
