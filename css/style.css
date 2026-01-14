@@ -169,6 +169,15 @@ body {
     transform: scale(1.05);
 }
 
+.screen button:focus-visible {
+    background-color: #fff;
+    color: #000;
+    box-shadow: 0 0 20px #4FC3F7;
+    outline: 2px solid #4FC3F7;
+    outline-offset: 4px;
+    transform: scale(1.05);
+}
+
 .hidden {
     display: none;
 }
@@ -221,6 +230,13 @@ body {
     background-color: rgba(255, 255, 255, 0.3);
     transform: scale(0.95);
     border-color: rgba(255, 255, 255, 0.6);
+}
+
+.control-btn:focus-visible {
+    outline: 2px solid #4FC3F7;
+    outline-offset: 4px;
+    border-color: #4FC3F7;
+    box-shadow: 0 0 15px rgba(79, 195, 247, 0.5);
 }
 
 .control-btn:active img {
