@@ -60,6 +60,9 @@ class Game {
         
         // Start the game loop
         this.gameLoop();
+
+        // Focus start button for accessibility
+        document.getElementById('start-button').focus();
     }
 
     /**
@@ -402,6 +405,15 @@ class Game {
     showScreen(screen) {
         this.startScreen.style.display = screen === 'start' ? 'block' : 'none';
         this.gameOverScreen.style.display = screen === 'game-over' ? 'block' : 'none';
+
+        // Manage focus for accessibility
+        if (screen === 'start') {
+            document.getElementById('start-button').focus();
+        } else if (screen === 'game-over') {
+            document.getElementById('play-again-button').focus();
+        } else if (screen === 'gameplay') {
+            this.canvas.focus();
+        }
     }
 }
 

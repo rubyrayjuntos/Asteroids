@@ -275,4 +275,11 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
     background: #555;
-} 
+}
+/* Focus visible styles for accessibility */
+.screen button:focus-visible,
+#game-canvas:focus-visible {
+    outline: 2px solid #4FC3F7;
+    outline-offset: 4px;
+    box-shadow: 0 0 15px #4FC3F7;
+}
