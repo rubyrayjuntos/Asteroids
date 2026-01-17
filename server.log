@@ -1,0 +1,19 @@
+
+> asteroids-game@1.0.0 start /app
+> node server.js
+
+
+🎮 Asteroids Game Server Running!
+=====================================
+📱 Local: http://localhost:3000
+🌐 Network: http://192.168.0.2:3000
+
+📋 Instructions for your friend:
+1. Connect to the same WiFi network as this computer
+2. Open Safari/Chrome on iPhone and go to: http://192.168.0.2:3000
+3. Tap Share → "Add to Home Screen" to install as app
+
+⚠️  Make sure your firewall allows connections on port 3000
+=====================================
+
+ ELIFECYCLE  Command failed.
