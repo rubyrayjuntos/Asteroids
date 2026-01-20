@@ -5,6 +5,12 @@
     box-sizing: border-box;
 }
 
+/* Accessibility: Visible focus states */
+*:focus-visible {
+    outline: 3px solid #4FC3F7;
+    outline-offset: 4px;
+}
+
 body {
     font-family: 'Courier New', monospace;
     background-color: #000;
