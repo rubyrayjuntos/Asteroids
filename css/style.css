@@ -275,4 +275,9 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
     background: #555;
-} 
+}
+/* Accessibility: Visible Focus States */
+:focus-visible {
+    outline: 3px solid #4FC3F7;
+    outline-offset: 4px;
+}
