@@ -58,6 +58,10 @@ class Game {
         audioManager.init();
         audioManager.loadSounds();
         
+        // Focus start button for accessibility
+        const startBtn = document.getElementById('start-button');
+        if (startBtn) startBtn.focus();
+
         // Start the game loop
         this.gameLoop();
     }
@@ -66,6 +70,11 @@ class Game {
      * Start a new game
      */
     startGame() {
+        // Blur active element to prevent input conflicts
+        if (document.activeElement) {
+            document.activeElement.blur();
+        }
+
         this.state = 'GAMEPLAY';
         this.score = 0;
         this.lives = 3;
@@ -402,6 +411,15 @@ class Game {
     showScreen(screen) {
         this.startScreen.style.display = screen === 'start' ? 'block' : 'none';
         this.gameOverScreen.style.display = screen === 'game-over' ? 'block' : 'none';
+
+        // Manage focus for accessibility
+        if (screen === 'start') {
+            const startBtn = document.getElementById('start-button');
+            if (startBtn) startBtn.focus();
+        } else if (screen === 'game-over') {
+            const playAgainBtn = document.getElementById('play-again-button');
+            if (playAgainBtn) playAgainBtn.focus();
+        }
     }
 }
 
