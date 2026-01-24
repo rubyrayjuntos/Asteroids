@@ -275,4 +275,10 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
     background: #555;
-} 
+}
+
+/* Accessibility Focus Styles */
+:focus-visible {
+    outline: 3px solid #4FC3F7;
+    outline-offset: 4px;
+}
