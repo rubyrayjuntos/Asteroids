@@ -85,6 +85,11 @@ class InputHandler {
      * @param {KeyboardEvent} event - Keyboard event
      */
     handleKeyDown(event) {
+        // Prevent game controls from interfering with UI elements
+        if (['BUTTON', 'A', 'INPUT', 'TEXTAREA', 'SELECT'].includes(event.target.tagName)) {
+            return;
+        }
+
         switch (event.code) {
             case 'ArrowLeft':
                 this.state.rotateLeft = true;
