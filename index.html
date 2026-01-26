@@ -26,7 +26,7 @@
 <body>
     <div id="game-container">
         <!-- Game Canvas -->
-        <canvas id="game-canvas" width="800" height="600"></canvas>
+        <canvas id="game-canvas" width="800" height="600" role="img" aria-label="Asteroids Game Screen"></canvas>
         
         <!-- UI Layer -->
         <div id="ui-layer">
@@ -65,16 +65,16 @@
         
         <!-- Touch Controls -->
         <div id="touch-controls">
-            <button id="touch-left" class="control-btn">
+            <button id="touch-left" class="control-btn" aria-label="Rotate Left">
                 <img src="assets/images/button-left.svg" alt="Left" width="30" height="30">
             </button>
-            <button id="touch-right" class="control-btn">
+            <button id="touch-right" class="control-btn" aria-label="Rotate Right">
                 <img src="assets/images/button-right.svg" alt="Right" width="30" height="30">
             </button>
-            <button id="touch-up" class="control-btn">
+            <button id="touch-up" class="control-btn" aria-label="Thrust">
                 <img src="assets/images/button-up.svg" alt="Thrust" width="30" height="30">
             </button>
-            <button id="touch-down" class="control-btn">
+            <button id="touch-down" class="control-btn" aria-label="Fire">
                 <img src="assets/images/button-down.svg" alt="Fire" width="30" height="30">
             </button>
         </div>
