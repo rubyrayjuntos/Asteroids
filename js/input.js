@@ -85,6 +85,12 @@ class InputHandler {
      * @param {KeyboardEvent} event - Keyboard event
      */
     handleKeyDown(event) {
+        // Ignore input if focusing on UI elements
+        const targetTag = event.target.tagName;
+        if (['BUTTON', 'A', 'INPUT', 'TEXTAREA', 'SELECT'].includes(targetTag)) {
+            return;
+        }
+
         switch (event.code) {
             case 'ArrowLeft':
                 this.state.rotateLeft = true;
@@ -108,6 +114,12 @@ class InputHandler {
      * @param {KeyboardEvent} event - Keyboard event
      */
     handleKeyUp(event) {
+        // Ignore input if focusing on UI elements
+        const targetTag = event.target.tagName;
+        if (['BUTTON', 'A', 'INPUT', 'TEXTAREA', 'SELECT'].includes(targetTag)) {
+            return;
+        }
+
         switch (event.code) {
             case 'ArrowLeft':
                 this.state.rotateLeft = false;
