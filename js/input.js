@@ -85,6 +85,9 @@ class InputHandler {
      * @param {KeyboardEvent} event - Keyboard event
      */
     handleKeyDown(event) {
+        // Ignore input if the user is interacting with UI elements
+        if (['BUTTON', 'INPUT', 'SELECT', 'TEXTAREA', 'A'].includes(event.target.tagName)) return;
+
         switch (event.code) {
             case 'ArrowLeft':
                 this.state.rotateLeft = true;
