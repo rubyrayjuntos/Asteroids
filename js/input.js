@@ -97,6 +97,10 @@ class InputHandler {
                 this.handleThrustChange();
                 break;
             case 'Space':
+                // Allow default button activation if focused
+                if (document.activeElement.tagName === 'BUTTON') {
+                    return;
+                }
                 event.preventDefault();
                 this.state.fire = true;
                 break;

@@ -275,4 +275,17 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
     background: #555;
-} 
+}
+/* Accessibility Focus Styles */
+.screen button:focus-visible,
+.control-btn:focus-visible {
+    outline: 3px solid #4FC3F7;
+    outline-offset: 4px;
+    box-shadow: 0 0 15px #4FC3F7;
+}
+
+.screen button:focus:not(:focus-visible),
+.control-btn:focus:not(:focus-visible) {
+    outline: none;
+    box-shadow: none;
+}
