@@ -58,6 +58,9 @@ class Game {
         audioManager.init();
         audioManager.loadSounds();
         
+        // Ensure start screen is shown and focused
+        this.showScreen('start');
+
         // Start the game loop
         this.gameLoop();
     }
@@ -402,6 +405,13 @@ class Game {
     showScreen(screen) {
         this.startScreen.style.display = screen === 'start' ? 'block' : 'none';
         this.gameOverScreen.style.display = screen === 'game-over' ? 'block' : 'none';
+
+        // Accessibility: Move focus to primary action
+        if (screen === 'start') {
+            setTimeout(() => document.getElementById('start-button').focus(), 100);
+        } else if (screen === 'game-over') {
+            setTimeout(() => document.getElementById('play-again-button').focus(), 100);
+        }
     }
 }
 
