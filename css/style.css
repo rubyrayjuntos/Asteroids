@@ -13,6 +13,20 @@ body {
     user-select: none;
 }
 
+/* Accessibility & Focus Styles */
+:focus-visible {
+    outline: 3px solid #4FC3F7;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+button:focus-visible,
+.control-btn:focus-visible {
+    outline: 3px solid #4FC3F7;
+    outline-offset: 4px;
+    box-shadow: 0 0 15px rgba(79, 195, 247, 0.5);
+}
+
 /* Game Container */
 #game-container {
     position: relative;
