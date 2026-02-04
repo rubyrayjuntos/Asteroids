@@ -402,6 +402,19 @@ class Game {
     showScreen(screen) {
         this.startScreen.style.display = screen === 'start' ? 'block' : 'none';
         this.gameOverScreen.style.display = screen === 'game-over' ? 'block' : 'none';
+
+        // Manage focus for accessibility
+        if (screen === 'start') {
+            setTimeout(() => {
+                const startBtn = document.getElementById('start-button');
+                if (startBtn) startBtn.focus();
+            }, 100);
+        } else if (screen === 'game-over') {
+            setTimeout(() => {
+                const playAgainBtn = document.getElementById('play-again-button');
+                if (playAgainBtn) playAgainBtn.focus();
+            }, 100);
+        }
     }
 }
 
