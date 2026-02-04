@@ -275,4 +275,11 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
     background: #555;
-} 
+}
+/* Add accessible focus states */
+button:focus-visible,
+.control-btn:focus-visible {
+    outline: 3px solid #4FC3F7;
+    outline-offset: 4px;
+    box-shadow: 0 0 15px #4FC3F7;
+}
